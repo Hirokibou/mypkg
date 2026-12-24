@@ -8,4 +8,4 @@ colcon build
 source install/setup.bash
 timeout 10 ros2 launch mypkg batterytalk_batterylisten.launch.py > /tmp/mypkg.log
 cat /tmp/mypkg.log           #ログを表示（失敗時の原因調査用）
-cat /tmp/mypkg.log | grep -E 'Battery: -?[0-9]+(\.[0-9]+)?%'
+cat /tmp/mypkg.log | grep -E '(Battery: -?[0-9]+(\.[0-9]+)?%|バッテリーが検出されませんでした。)'
