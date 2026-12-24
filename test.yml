@@ -13,3 +13,4 @@ jobs:
           path: ros2_ws/src/mypkg  #ワークスペースの形でリポジトリを配置
       - name: build and test
         run: bash -xv ./ros2_ws/src/mypkg/test/test.bash $GITHUB_WORKSPACE
+        run: bash -xv ./ros2_ws/src/mypkg/test/test_battery.bash $GITHUB_WORKSPACE
