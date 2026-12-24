@@ -14,6 +14,5 @@ jobs:
 
       - name: build and test
         shell: bash
-        run: |
-          bash -xv ./ros2_ws/src/mypkg/test/test.bash "$GITHUB_WORKSPACE"
-          bash -xv ./ros2_ws/src/mypkg/test/test_battery.bash "$GITHUB_WORKSPACE"
+        run: bash -xv ./ros2_ws/src/mypkg/test/test.bash "$GITHUB_WORKSPACE"
+        run: bash -xv ./ros2_ws/src/mypkg/test/test_battery.bash "$GITHUB_WORKSPACE"
