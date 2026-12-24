@@ -15,13 +15,5 @@ jobs:
       - name: build and test
         shell: bash
         run: |
-          set -e
-          set -o pipefail
-          source /opt/ros/jazzy/setup.bash
-
-          cd "$GITHUB_WORKSPACE/ros2_ws"
-          colcon build --symlink-install
-
-          source install/setup.bash
-          bash -xv ./src/mypkg/test/test.bash "$GITHUB_WORKSPACE"
-          bash -xv ./src/mypkg/test/test_battery.bash "$GITHUB_WORKSPACE"
+          bash -xv ./ros2_ws/src/mypkg/test/test.bash "$GITHUB_WORKSPACE"
+          bash -xv ./ros2_ws/src/mypkg/test/test_battery.bash "$GITHUB_WORKSPACE"
