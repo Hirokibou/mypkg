@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Hiroki Ueno
+# SPDX-License-Identifier: BSD-3-Clause
+
 from setuptools import find_packages, setup
 import os                  #追加。OSの機能のパッケージ
 from glob import glob      #追加。グロブ（ワイルドカード）を扱う関数
