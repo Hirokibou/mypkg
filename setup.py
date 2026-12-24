@@ -29,6 +29,7 @@ setup(
         'console_scripts': [
   		'talker = mypkg.talker:main',      #talker.pyのmain関数をtalkerという名前で
             	'listener = mypkg.listener:main', #後で使うので書いておいてコメントアウト
+		'batterytalker = mypkg.battery_talker:main',
         ],
     },
 )
