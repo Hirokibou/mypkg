@@ -1,4 +1,4 @@
-kk# SPDX-FileCopyrightText: 2026 Hiroki Ueno
+# SPDX-FileCopyrightText: 2026 Hiroki Ueno
 # SPDX-License-Identifier: BSD-3-Clause
 
 import rclpy
