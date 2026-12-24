@@ -1,18 +1,12 @@
-# SPDX-FileCopyrightText: 2026 Hiroki Ueno
-# SPDX-License-Identifier: BSD-3-Clause
-
 name: test
 on: push
 jobs:
   test:
     runs-on: ubuntu-latest
-    container: ros:jazzy           # ROS 2 Jazzyの公式コンテナを使う
+    container: ros:jazzy           #ROS 2 Jazzyの公式コンテナを使う
     steps:
       - uses: actions/checkout@v4
         with:
-          path: ros2_ws/src/mypkg  # ワークスペースの形でリポジトリを配置
-
+          path: ros2_ws/src/mypkg  #ワークスペースの形でリポジトリを配置
       - name: build and test
-        shell: bash
-        run: bash -xv ./ros2_ws/src/mypkg/test/test.bash "$GITHUB_WORKSPACE"
-        run: bash -xv ./ros2_ws/src/mypkg/test/test_battery.bash "$GITHUB_WORKSPACE"
+        run: bash -xv ./ros2_ws/src/mypkg/test/test.bash $GITHUB_WORKSPACE
