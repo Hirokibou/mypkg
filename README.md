@@ -5,26 +5,45 @@
 ## mypkg内容
 
 - battery_talker(新規追加:パブリッシャー)
+
   ロカールPCのバッテリー残量を取得とそれをトピック(/battery_percent)を送信。
+
 - /battery_percent(新規追加:トピック)
+
   パブリッシャーとサブスクライバの通信
+
 - battery_listener(新規追加:サブスクライバ)
+
   トピック(/battery_percent)からメッセージを受信し、バッテリー残量を出力する。
+
 - batterytalk_batterylisten.launch
+
   launchファイルで一度にパブリッシャーとサブスクライバを起動できる。
 
 - talker(既存:パブリッシャー)
+
   0.5秒おきにカウントし、それをトピック(/countup)を送信
+
 - /countup(既存:トピック)
+
   パブリッシャーとサブスクライバの通信
+
 - listener(既存:サブスクライバ)
+
   トピック(/countup)からメッセージを受信し、カウントを出力する。
+
 - talk_listen.launch
+
   launchファイルで一度にパブリッシャーとサブスクライバを起動できる。
 
+###その他
+
 - package.xml
+
   ノードを動かすための必要なものを記述
+
 - setup.py
+
   上記の実行するものを記述
 
 ## mypkgの導入方法
