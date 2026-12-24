@@ -4,6 +4,8 @@
 
 ## mypkg内容
 
+### 新規追加：バッテリー残量チェック
+
 - battery_talker(新規追加:パブリッシャー)
 
   ロカールPCのバッテリー残量を取得とそれをトピック(/battery_percent)を送信。
@@ -19,6 +21,8 @@
 - batterytalk_batterylisten.launch
 
   launchファイルで一度にパブリッシャーとサブスクライバを起動できる。
+
+### 既存：カウント
 
 - talker(既存:パブリッシャー)
 
